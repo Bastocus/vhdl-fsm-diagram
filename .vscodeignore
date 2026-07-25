@@ -12,6 +12,7 @@ tsconfig.test.json
 build-vsix.ps1
 build-vsix.bat
 CLAUDE.md
+AGENTS.md
 **/*.vsix
 scripts/**
 .github/**
